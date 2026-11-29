@@ -22,15 +22,16 @@
 | 26/11 | Poli | PEF3401 Mecânica das Estruturas II | P2 |
 | 26/11 | Poli | PTR3522 Gestão de Pavimentos | P2 |
 | 27/11 | Einstein | BSDigEH | P3 |
+| 30/11 | Poli | Cidades Inteligentes | Apresentação dos projetos (segunda data, 8h20; bate com aula de BioMat) |
 | 01/12 | Poli | PCC3412 Real Estate | P2 |
 | 02/12 | Poli | PTR3432 Aeroportos | P2 |
 | 03/12 | Einstein | Física Médica | P2 |
 | 04/12 | Poli | PEF3402 Estruturas de Aço | P2 |
 | 07/12 | Einstein | Biomateriais | P2 |
-| 07/12 | Poli | Cidades Inteligentes | Prova final |
+| 07/12 | Poli | Cidades Inteligentes | Prova final (8h20; bate com a P2 de BioMat às 8h) |
 | 08/12 | Poli | PTR3534 Transporte Aéreo | Prova final |
 
-Sem avaliação na agenda: TCC, PTR3514 SIT (além do projeto). Conferido com a agenda em 18/10, 25/10, 01/11, 08/11, 15/11 e 22/11 (revisão semanal, até 23/12, nada depois de 08/12). Única mudança: P3 SisDig saiu de 11/11 e foi para 25/11 (evento alterado em 11/11). "P2 R4" em 26/11 é a P2 de PEF3401. Canvas não conferido (Chrome indisponível na execução em nuvem).
+Sem avaliação na agenda: TCC, PTR3514 SIT (além do projeto). Conferido com a agenda em 18/10, 25/10, 01/11, 08/11, 15/11, 22/11 e 29/11 (revisão semanal, até 23/12, nada depois de 08/12). Única mudança: P3 SisDig saiu de 11/11 e foi para 25/11 (evento alterado em 11/11). "P2 R4" em 26/11 é a P2 de PEF3401. Canvas não conferido (Chrome indisponível na execução em nuvem).
 
 A confirmar com o Ref: "Projeto Final - SIT" também em 11/11 (além de 04/11); "PBL Banca" em 01/12 (matéria?); "Apresentação - PETCT" em 05/11; "Apresentação dos Projetos - Cidades Inteligentes" também em 30/11. Novos na agenda em 18/10, sem tarefa (não batem com os prefixos de avaliação): "Relatório Parcial" em 27/10, "Visita CETEC - BioMat" em 23/11, "Psub Bioética" em 01/12 (SUB, ignorada).
 
@@ -39,3 +40,5 @@ Visto em email (23/10): último Quiz SisDig em 27/10 (segunda chamada 04/11); em
 Visto em email (29/10): SUB da P1 de Bioética combinada com Marco Barros para 09/11 12h30 (sala dos professores; pedir na secretaria e pagar antes). Não está na agenda.
 
 Visto em email (18/11): ModelS em 24/11 com relatório final de até 15 páginas (sem referências e apêndice de código), apresentação de 10 min + 5 min de arguição (8h às 10h), arguição individual das 10h às 13h e das 15h40 às 18h, e rascunho de pôster vertical 120 x 80 para imprimir durante a semana.
+
+Revisão de 29/11: nenhuma data de prova mudou. A apresentação de Cidades de 30/11 (que estava "a confirmar") virou tarefa no Tarefas DB. Novos na agenda, sem nota: "Despedida Tio André" 08/12 (dia inteiro, dia da final de Transporte Aéreo), "Churras Ref" 19/12 (dia inteiro, bloqueado no planejador), "Jogos Vorazes" 29/11 20h40 (ingresso, veio do Gmail). Continua a confirmar: "AULA 10 - Apresentação Final" 30/11 14h30 (matéria?) e "PBL Banca" 30/11 (dia inteiro).

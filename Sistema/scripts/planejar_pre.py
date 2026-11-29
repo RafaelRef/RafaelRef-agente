@@ -30,7 +30,8 @@ for ch, s, e in existentes:
 # bloqueios pessoais e almoço
 BLOQ = {date(2026,10,17): (0,1440), date(2026,10,16): (19*60,1440), date(2026,10,30): (12*60,1440),
         date(2026,11,13): (19*60,1440), date(2026,11,21): (16*60,1440),
-        date(2026,12,10): (0,1440), date(2026,12,13): (19*60,1440)}  # aniversário do Ref e mêsversário (2026-11-22)
+        date(2026,12,10): (0,1440), date(2026,12,13): (19*60,1440),  # aniversário do Ref e mêsversário (2026-11-22)
+        date(2026,12,19): (0,1440)}  # Churras Ref (dia inteiro, 2026-11-29)
 for d,(a,b) in BLOQ.items(): add(d,a,b)
 d0 = date(2026,10,14)
 for i in range(70):
@@ -77,6 +78,7 @@ A = [
  ('2026-11-26','PEF3401 Mecânica das Estruturas II','Poli','P','P2 PEF3401','3f91f5b2-a2e4-8197-b470-fbd227412424'),
  ('2026-11-26','PTR3522 Gestão de Pavimentos','Poli','P','P2 PTR3522','3f91f5b2-a2e4-8128-b13b-eb9bec17c994'),
  ('2026-11-27','BSDigEH','Einstein','P','P3 BSDigEH','3f91f5b2-a2e4-8100-921b-e9a6b3fc7bf4'),
+ ('2026-11-30','Cidades Inteligentes','Poli','Proj','Apresentação Cidades 30/11','4271f5b2-a2e4-814a-8a2f-f11b0a249c16'),  # segunda data, só tarefa (2026-11-29)
  ('2026-12-01','PCC3412 Real Estate','Poli','P','P2 PCC3412','3f91f5b2-a2e4-812d-a726-d229fff74c8a'),
  ('2026-12-02','PTR3432 Aeroportos','Poli','P','P2 PTR3432','3f91f5b2-a2e4-8167-a619-c3e9ee518b9c'),
  ('2026-12-03','Física Médica','Einstein','P','P2 FisMed','3f91f5b2-a2e4-81f3-b728-e2154c4f0aa7'),
