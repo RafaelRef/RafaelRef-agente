@@ -109,3 +109,11 @@
 | 2026-11-26 | e-Disciplinas | PTR3432 Aeroportos | 6633020 | 08 - Helicópteros |
 | 2026-11-26 | e-Disciplinas | PTR3522 Gestão de Pavimentos | 6636736 (= 6636735 na outra turma) | Aula 14 Palestra Arteris |
 | 2026-11-26 | e-Disciplinas | PEF3401 | 6639910 | Oficina 7 Respostas (1 página, só respostas finais; só registrado). Pendentes zerados |
+| 2026-11-30 | Canvas | Biomateriais | 2430744 | Lista de exercícios parte 2.pdf (Aula 15 Consolidação, 30/11; treino pra P2, sem entrega) |
+| 2026-11-30 | Canvas | Biomateriais | 2409052 | ISO-10993-16-2010.pdf (reatualizada 30/11, só registrado) |
+| 2026-11-30 | Canvas | Sistemas Digitais | 2430086 | SD_18_Arduino.pdf (pré-aula 18, ADC e PWM; virou tarefa opcional) |
+| 2026-11-30 | Canvas | Física Médica | assignment 463717 | Aviso na Prova 02: 03/12 14h, sala 02 da Morato, levar computador (virou tarefa) |
+| 2026-11-30 | Canvas | SisDig, BSDigEH, ModelS | assignments 465885, 465342, 460940 | Atualizados sem conteúdo novo (P3 entrega de projetos, P3 Hemato, PBL_aulas): só registrados |
+| 2026-11-30 | e-Disciplinas | Cidades Inteligentes | 6646001 | Sugestão de resumo e carta para a Prefeitura (docx) |
+| 2026-11-30 | e-Disciplinas | Cidades Inteligentes | 6645960, 6645973, 6645741, 6645742 | Tarefas de envio do trabalho final (texto e apresentação até 07/12 23h59; virou tarefa) e links por data de apresentação |
+| 2026-11-30 | e-Disciplinas | PTR3522 Gestão de Pavimentos | 6645629 (= 6645627 na outra turma) | Programa V5, correção da data da SUB (03/12) |
