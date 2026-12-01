@@ -121,3 +121,5 @@
 | 2026-12-01 | Canvas | Biomateriais | 2431419 | Aula de Exercícios 2ª parte (resolução das listas, 140 slides, por mapa) |
 | 2026-12-01 | Canvas | BSDigEH | assignment 465342 | P3 Hemato atualizada 01/12 sem descrição: só registrado |
 | 2026-12-01 | e-Disciplinas | PEF3401, PEF3402 | 6646680, 6646877 | Notas P2 (PEF3401) e Notas P1 (PEF3402): só registrados |
+| 2026-12-01 | Canvas | Física Médica | announcement 118662 | Aviso: avaliação de pares do seminário (forms, até 02/12; virou tarefa) |
+| 2026-12-01 | Canvas e e-Disciplinas | todos | - | Segunda rodada do dia: nenhum arquivo novo desde a rodada das 14h |
