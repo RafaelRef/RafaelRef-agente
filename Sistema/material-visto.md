@@ -117,3 +117,7 @@
 | 2026-11-30 | e-Disciplinas | Cidades Inteligentes | 6646001 | Sugestão de resumo e carta para a Prefeitura (docx) |
 | 2026-11-30 | e-Disciplinas | Cidades Inteligentes | 6645960, 6645973, 6645741, 6645742 | Tarefas de envio do trabalho final (texto e apresentação até 07/12 23h59; virou tarefa) e links por data de apresentação |
 | 2026-11-30 | e-Disciplinas | PTR3522 Gestão de Pavimentos | 6645629 (= 6645627 na outra turma) | Programa V5, correção da data da SUB (03/12) |
+| 2026-12-01 | Canvas | Biomateriais | 2431414, 2431415 | Simulado da prova final II + gabarito comentado (estrutura e peso da prova de 07/12; topicos-mais-cobrados criado) |
+| 2026-12-01 | Canvas | Biomateriais | 2431419 | Aula de Exercícios 2ª parte (resolução das listas, 140 slides, por mapa) |
+| 2026-12-01 | Canvas | BSDigEH | assignment 465342 | P3 Hemato atualizada 01/12 sem descrição: só registrado |
+| 2026-12-01 | e-Disciplinas | PEF3401, PEF3402 | 6646680, 6646877 | Notas P2 (PEF3401) e Notas P1 (PEF3402): só registrados |
