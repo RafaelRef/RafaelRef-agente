@@ -123,3 +123,4 @@
 | 2026-12-01 | e-Disciplinas | PEF3401, PEF3402 | 6646680, 6646877 | Notas P2 (PEF3401) e Notas P1 (PEF3402): só registrados |
 | 2026-12-01 | Canvas | Física Médica | announcement 118662 | Aviso: avaliação de pares do seminário (forms, até 02/12; virou tarefa) |
 | 2026-12-01 | Canvas e e-Disciplinas | todos | - | Segunda rodada do dia: nenhum arquivo novo desde a rodada das 14h |
+| 2026-12-02 | Canvas | BioMat, FisMed | assignments 464254, 463717 | Atualizados sem conteúdo novo (Aula 13 lab in vitro com anexos antigos 2421015/2424774; Prova 02 mesmo texto: 03/12 14h sala 02 Morato): só registrados |
