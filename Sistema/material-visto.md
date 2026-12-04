@@ -124,3 +124,5 @@
 | 2026-12-01 | Canvas | Física Médica | announcement 118662 | Aviso: avaliação de pares do seminário (forms, até 02/12; virou tarefa) |
 | 2026-12-01 | Canvas e e-Disciplinas | todos | - | Segunda rodada do dia: nenhum arquivo novo desde a rodada das 14h |
 | 2026-12-02 | Canvas | BioMat, FisMed | assignments 464254, 463717 | Atualizados sem conteúdo novo (Aula 13 lab in vitro com anexos antigos 2421015/2424774; Prova 02 mesmo texto: 03/12 14h sala 02 Morato): só registrados |
+| 2026-12-04 | Canvas | BioMat | 2431419 | Aula de Exercícios 2ª parte renomeada "(multipla escolha)" em 04/12; mesmo tamanho e modified_at de 30/11, conteúdo igual: só registrado |
+| 2026-12-04 | Canvas | FisMed, ModelS | assignments 466440, 466439, 466611, 466609, 460940, 464078; announcement 118733 | Notas lançadas (Atividades em aula, Seminários, Banca PBL, 10%, TBL 3) sem descrição; aviso: vista do seminário depois da P2 de 03/12. Só registrados |
