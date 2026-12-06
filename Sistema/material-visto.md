@@ -127,3 +127,4 @@
 | 2026-12-04 | Canvas | BioMat | 2431419 | Aula de Exercícios 2ª parte renomeada "(multipla escolha)" em 04/12; mesmo tamanho e modified_at de 30/11, conteúdo igual: só registrado |
 | 2026-12-04 | Canvas | FisMed, ModelS | assignments 466440, 466439, 466611, 466609, 460940, 464078; announcement 118733 | Notas lançadas (Atividades em aula, Seminários, Banca PBL, 10%, TBL 3) sem descrição; aviso: vista do seminário depois da P2 de 03/12. Só registrados |
 | 2026-12-05 | Canvas | BioMat | 2329749, 2409035-2409053, assignment 466805 | Plano de Ensino e ISOs reatualizados em 04/12 à noite sem mudança de conteúdo (modified_at e tamanho antigos); TBL 2 GRAT atualizado sem descrição (nota). Só registrados |
+| 2026-12-05 | Canvas | 6 cursos | - | Segunda rodada do dia (23h56): nada novo desde 10h29 (files, modules, assignments, avisos) |
