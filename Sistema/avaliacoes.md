@@ -45,4 +45,6 @@ Visto em email (18/11): ModelS em 24/11 com relatório final de até 15 páginas
 Revisão de 29/11: nenhuma data de prova mudou. A apresentação de Cidades de 30/11 (que estava "a confirmar") virou tarefa no Tarefas DB. Novos na agenda, sem nota: "Despedida Tio André" 08/12 (dia inteiro, dia da final de Transporte Aéreo), "Churras Ref" 19/12 (dia inteiro, bloqueado no planejador), "Jogos Vorazes" 29/11 20h40 (ingresso, veio do Gmail). Continua a confirmar: "AULA 10 - Apresentação Final" 30/11 14h30 (matéria?) e "PBL Banca" 30/11 (dia inteiro).
 
 
+Revisão de 06/12: agenda conferida de 06/12 a 27/12. Avaliações restantes: 07/12 P2 BioMat e final Cidades, 09/12 apresentação final ITS (aula de SIT 9h20), 11/12 exame BSDigEH. Final de Transporte Aéreo (08/12) continua fora da agenda. As aulas sumiram da agenda depois de 07/12 (só sobraram SIT 09/12 e BSDigEH 11/12, séries editadas em 04/12). "Churras Ref" de 19/12 saiu; entraram "Formatura ETIM Paulista" 19/12 e "Formatura ETIM Paraisópolis" 20/12 (dia inteiro). Nada com nota depois de 11/12.
+
 Mudança vista em 04/12 (resumo noturno): a prova final de PTR3534 Transporte Aéreo de 08/12 sumiu da agenda (série editada em 04/12 18h34). Removida da tabela; a tarefa no Notion ficou aberta até o Ref confirmar. Entraram "Apresentação final ITS" 09/12 e "Exame Bio" 11/12.

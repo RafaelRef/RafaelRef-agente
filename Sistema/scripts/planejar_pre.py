@@ -85,7 +85,9 @@ A = [
  ('2026-12-04','PEF3402 Estruturas de Aço','Poli','P','P2 PEF3402','3f91f5b2-a2e4-8185-85e6-cf52254ec039'),
  ('2026-12-07','Biomateriais','Einstein','P','P2 BioMat','3f91f5b2-a2e4-811e-86d0-f70e1cdf2279'),
  ('2026-12-07','Cidades Inteligentes','Poli','P','Prova final Cidades','3f91f5b2-a2e4-8165-a454-d22801a5cfa3'),
- ('2026-12-08','PTR3534 Transporte Aéreo','Poli','P','Prova final Transporte Aéreo','3f91f5b2-a2e4-81ea-9c22-ff1021eb30c7'),
+ # ('2026-12-08','PTR3534 Transporte Aéreo','Poli','P','Prova final Transporte Aéreo','3f91f5b2-a2e4-81ea-9c22-ff1021eb30c7'),  # sumiu da agenda em 04/12 (2026-12-06)
+ ('2026-12-09','PTR3514 SIT','Poli','Proj','Apresentação final ITS','42e1f5b2-a2e4-8183-86c1-c3a02e50ffd2'),  # entrou na agenda em 04/12 (2026-12-06)
+ ('2026-12-11','BSDigEH','Einstein','P','Exame BSDigEH','42c1f5b2-a2e4-818f-9a80-fa6c876e3c2a'),  # "Exame Bio" 8h, tarefa veio do Gmail (2026-12-06)
 ]
 PROVA_DAY_BLOCK = set()  # dia de prova: sem sessão depois dela -> simplificação: dia inteiro livre
 for ds,m,fac,tp,nome,tid in A:
