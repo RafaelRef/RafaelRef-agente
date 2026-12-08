@@ -128,3 +128,5 @@
 | 2026-12-04 | Canvas | FisMed, ModelS | assignments 466440, 466439, 466611, 466609, 460940, 464078; announcement 118733 | Notas lançadas (Atividades em aula, Seminários, Banca PBL, 10%, TBL 3) sem descrição; aviso: vista do seminário depois da P2 de 03/12. Só registrados |
 | 2026-12-05 | Canvas | BioMat | 2329749, 2409035-2409053, assignment 466805 | Plano de Ensino e ISOs reatualizados em 04/12 à noite sem mudança de conteúdo (modified_at e tamanho antigos); TBL 2 GRAT atualizado sem descrição (nota). Só registrados |
 | 2026-12-05 | Canvas | 6 cursos | - | Segunda rodada do dia (23h56): nada novo desde 10h29 (files, modules, assignments, avisos) |
+| 2026-12-08 | Canvas | BioMat | 2409035, 2409037, 2409040, 2409041, 2409047; assignment 466396; announcements 118803, 118821 | ISOs reatualizadas em 07/12 sem mudança (modified_at de 23/10); Prova Final 07/12 atualizada; avisos: prova 07/12 8h-10h e médias finais lançadas (zero reprovados). Só registrados |
+| 2026-12-08 | Canvas | Bioética | assignments 443648, 463919 | Avaliação Teórica II e Segunda Chamada P1 atualizadas em 07/12 sem prazo novo: só registrados |
