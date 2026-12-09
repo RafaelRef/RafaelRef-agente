@@ -130,3 +130,4 @@
 | 2026-12-05 | Canvas | 6 cursos | - | Segunda rodada do dia (23h56): nada novo desde 10h29 (files, modules, assignments, avisos) |
 | 2026-12-08 | Canvas | BioMat | 2409035, 2409037, 2409040, 2409041, 2409047; assignment 466396; announcements 118803, 118821 | ISOs reatualizadas em 07/12 sem mudança (modified_at de 23/10); Prova Final 07/12 atualizada; avisos: prova 07/12 8h-10h e médias finais lançadas (zero reprovados). Só registrados |
 | 2026-12-08 | Canvas | Bioética | assignments 443648, 463919 | Avaliação Teórica II e Segunda Chamada P1 atualizadas em 07/12 sem prazo novo: só registrados |
+| 2026-12-09 | Canvas | FisMed, SisDig | assignments 467150, 463717, 467143, 465885, 467147 | Média Final de FisMed e Nota final de SisDig criadas; Prova 02 FisMed, P3 projetos e TBL1 GRAT de SisDig atualizados (notas, sem descrição nova). Nenhum arquivo nem aviso novo. Só registrados |
