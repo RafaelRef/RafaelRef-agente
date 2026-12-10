@@ -132,3 +132,4 @@
 | 2026-12-08 | Canvas | Bioética | assignments 443648, 463919 | Avaliação Teórica II e Segunda Chamada P1 atualizadas em 07/12 sem prazo novo: só registrados |
 | 2026-12-09 | Canvas | FisMed, SisDig | assignments 467150, 463717, 467143, 465885, 467147 | Média Final de FisMed e Nota final de SisDig criadas; Prova 02 FisMed, P3 projetos e TBL1 GRAT de SisDig atualizados (notas, sem descrição nova). Nenhum arquivo nem aviso novo. Só registrados |
 | 2026-12-09 | Canvas | BSDigEH | assignments 451973, 461355, 465342 | Segunda rodada do dia (20h28): Teste 1, Prova 2 e P3 Hemato atualizados à noite sem descrição nem prazo (notas). Nenhum arquivo nem aviso novo nos 6 cursos. Só registrados |
+| 2026-12-10 | Canvas | SisDig | assignments 467291, 467287, 467147 | NF Prova 2 e NF Laboratórios criados e TBL1 GRAT atualizado (notas, sem descrição). Nenhum arquivo nem aviso novo nos 6 cursos. Só registrados |
