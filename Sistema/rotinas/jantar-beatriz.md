@@ -7,6 +7,7 @@ Objetivo (pedido do Ref em 15/12/2026): reativar o hábito de sair pra jantar co
 1. Ranking: se `Encontros/restaurantes.md` não tiver a seção "Ranking" ou ela tiver mais de 60 dias, refaça a triagem (passo "Triagem" abaixo) antes do resto.
 2. Data do mês: veja em `Encontros/historico.md` se o mês atual já tem data. Se não tem:
    - Escolha uma sexta ou um sábado, às 20h, pelo menos 8 dias à frente. Se não houver data assim no mês atual, passe pro mês seguinte.
+   - Dia 13 (pedido do Ref): o namoro começou em 13 de janeiro, então todo dia 13 é mesversário deles. Se o dia 13 do mês cair numa sexta ou sábado livre, prefira ele. Se a data escolhida cair num dia 13, destaque isso na mensagem. Em janeiro, 13/01 é aniversário de namoro: avise o Ref na mensagem e pergunte se ele quer o jantar nesse dia mesmo se for dia de semana.
    - Data suave: sem prova, TBL, quiz ou entrega na mesma semana nem na segunda seguinte (agenda principal e `Sistema/avaliacoes.md`), sem conflito com outro evento na agenda principal nesse horário, e evite feriados e datas como Natal e Réveillon.
    - Crie na agenda principal (`rafayosano@gmail.com`) o evento "Jantar com a Beatriz", 20h às 22h30, descrição `[agente] chave=jantar-AAAA-MM`, restaurante "a definir". É o ÚNICO tipo de evento que o agente pode criar na agenda principal.
    - Registre em `Encontros/historico.md` (mês, data, status "data marcada").
@@ -31,13 +32,19 @@ Objetivo (pedido do Ref em 15/12/2026): reativar o hábito de sair pra jantar co
 
 Só quando algo aconteceu (data marcada, confirmação, triagem refeita). Na confirmação:
 ```
-Jantar com a Beatriz: <dia da semana> <data>, 20h
-Sugestão: <restaurante> (<bairro>, <tipo>), <nota> no Google (<n> avaliações), ~R$ <preço> pros dois
-Por quê: <uma ou duas linhas: o que dizem as avaliações recentes, pratos elogiados, buzz nas redes, clima pra date>
+Jantar com a Beatriz: <dia da semana>, <data>, 20h <(mesversário!) se for dia 13>
+
+<Restaurante> (<tipo de cozinha>)
+Resumo: <2 ou 3 frases: proposta da casa, ambiente, por que é bom pra date, o que dizem as avaliações recentes e as redes>
+Onde: <endereço>, <bairro> (<link do Google Maps>)
+Pratos principais: <3 ou 4 mais elogiados>
+Sobremesas: <2 ou 3 mais elogiadas>
+Preço: ~R$ <faixa> pros dois (<entrada, prato, sobremesa e bebida>)
+Avaliação: <nota> no Google (<n> avaliações); redes <alta, média ou baixa>
 Site: <link> | Instagram: <link>
 Plano B:
 - <restaurante> (<bairro>, <tipo>, <nota>, ~R$ <preço>): site <link> | Instagram <link>
 - <restaurante> (<bairro>, <tipo>, <nota>, ~R$ <preço>): site <link> | Instagram <link>
-Reserva: <como>. Responde "pode reservar" que eu reservo.
+Reserva: <como reserva>, pra <dia da semana> <data> às 20h. Responde "pode reservar" que eu reservo.
 ```
 Quando só marcou a data: uma linha com a data. Se nada aconteceu: "Nada do jantar essa semana."
