@@ -2,9 +2,9 @@
 
 | Mês | Data | Restaurante | Status |
 |---|---|---|---|
-| 2027-01 | sáb 16/01/2027, 20h | a definir | data marcada (evento id di994tsm4lqunjfqhkg2la3608) |
+| 2026-12 | sem jantar | | Nenhuma sexta/sábado livre a 8+ dias que não fosse Natal ou dia seguinte (25 e 26/12); passou pra janeiro |
+| 2027-01 | sáb 16/01/2027, 20h | a definir | data marcada (evento id di994tsm4lqunjfqhkg2la3608, chave=jantar-2027-01) |
 
 Notas:
 - 15/12/2026: dezembro sem data. As únicas sextas e sábados com 8+ dias de antecedência eram 25/12 (Natal) e 26/12 (fim de semana do Natal), então passou pra janeiro. 13/01/2027 (aniversário de namoro) cai numa quarta; marcado sáb 16/01 e perguntado ao Ref se prefere o dia 13 mesmo.
-| 2026-12 | sem jantar | | Nenhuma sexta/sábado livre a 8+ dias que não fosse Natal ou dia seguinte (25 e 26/12); passou pra janeiro |
-| 2027-01 | sáb 16/01/2027, 20h | a definir | data marcada (evento id di994tsm4lqunjfqhkg2la3608, chave=jantar-2027-01) |
+- 15/12/2026 (execução seguinte): triagem completa e ranking gravado em `restaurantes.md`. Evento de 16/01 conferido na agenda, sem mudança. Ainda sem resposta do Ref sobre jantar no dia 13/01 (quarta).
