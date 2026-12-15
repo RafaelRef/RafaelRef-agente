@@ -10,3 +10,4 @@ Notas:
 - 15/12/2026 (execução seguinte): triagem completa e ranking gravado em `restaurantes.md`. Evento de 16/01 conferido na agenda, sem mudança. Ainda sem resposta do Ref sobre jantar no dia 13/01 (quarta).
 - 15/12/2026 (nova execução): evento de 16/01 conferido, sem conflito na agenda nem avaliação na semana. Faltam 32 dias, confirmação só entre 7 e 11/01. Sem resposta do Ref sobre o dia 13/01.
 - 15/12/2026: Ref decidiu manter o jantar de janeiro no sábado 16/01 (não no dia 13). Não perguntar de novo.
+- 15/12/2026 (outra execução): evento de 16/01 conferido, sem mudança nem conflito (11 a 18/01 só IC na terça e lembretes de dia inteiro). Confirmação entre 07 e 11/01.
