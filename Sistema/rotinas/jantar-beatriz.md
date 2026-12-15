@@ -46,11 +46,13 @@ Pedido do Ref em 15/12/2026: no celular, texto longo cansa. A análise continua 
 Jantar com a Beatriz: <dia da semana>, <data>, 20h <(dia 13, mesversário!) se for o caso>
 Minha sugestão: <restaurante> (<bairro>). As 3 opções estão na página acima.
 
-1. Qual restaurante? A, B ou C
+1. Qual restaurante? A, B ou C (ou D: nenhum, quero outras 3)
 2. A data <data> às 20h continua boa?
 3. Quer que eu reserve?
 ```
 Se a ferramenta de perguntas de múltipla escolha estiver disponível, faça essas 3 perguntas por ela; senão, em texto como acima. Se o Ref responder, siga: reserve o escolhido (passo 4), ou mude a data e o evento se ele pedir.
+
+Refresh (pedido do Ref em 15/12/2026): se ele responder D, "outras opções" ou algo parecido, escolha 3 restaurantes NOVOS, que não estavam em nenhuma página já mostrada pra esse jantar (anote os mostrados em `Encontros/historico.md`, coluna ou nota "já mostrados"), com a mesma análise a fundo, monte uma página nova e repita a mensagem curta e as perguntas. Pode repetir quantas vezes ele quiser; se ele disser o que não gostou (ex.: "mais barato", "algo japonês", "mais perto da Bia"), use isso pra escolher as próximas.
 
 ### Outras execuções
 
