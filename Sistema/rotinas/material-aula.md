@@ -48,7 +48,15 @@ PPTX: não testado. Mesma ideia com JSZip (cdnjs) lendo `ppt/slides/slide*.xml`.
    - Se o download ou o upload falhar, registre em `Sistema/log.md`, siga com o resto e cite em uma linha na notificação.
 3. Leia cada material (até 6) no visualizador ou pelo texto extraído.
 4. Escreva `Estudos/<materia>/<chave>.md`: conceitos-chave curtos, pré-requisitos e o que revisar, link para o original. Lista de exercício: o que cada questão pede, sem resolver. Prova antiga: atualize `Estudos/<materia>/topicos-mais-cobrados.md`.
-5. Resumo no Drive: crie um Google Doc com o resumo na pasta da matéria do semestre atual dentro de `Estudos Faculdades` (ids em `Sistema/drive.md`), com nome `Aula NN AAAA-MM-DD Resumo <título>` (mesma regra de número e data do passo 2). Se a pasta da matéria não existir, crie e registre o id em `Sistema/drive.md`. Antes de criar, confira se o Doc já existe (idempotência).
+5. Caderno da matéria (pedido do Ref em 15/12/2026): cada matéria tem UM Google Doc só, o caderno, na pasta da matéria no Drive, com nome `<matéria> Caderno <semestre>` (ex.: `EngClin (CEP) Caderno 2027.1`). O Ref escreve as anotações da aula dentro dele, então ele cresce aula a aula.
+   - Quando aparecer material da próxima aula (pré-aula, slides publicados antes da aula), acrescente no FIM do caderno uma seção nova:
+     - título `Aula NN AAAA-MM-DD Pré-aula: <assunto>` (mesma regra de número e data do passo 2);
+     - resumo do assunto pra ele chegar na aula sabendo o essencial: conceitos-chave, pré-requisitos, o que prestar atenção e o que ler antes, em tópicos curtos, com o link do material original;
+     - logo abaixo, um subtítulo `Anotações da aula` vazio, onde o Ref escreve durante a aula.
+   - Se o caderno ainda não existir, crie com essa primeira seção e registre o id em `Sistema/drive.md`.
+   - Só ACRESCENTE no fim. Nunca apague, reescreva nem mova o que já está no caderno, principalmente as anotações do Ref.
+   - Idempotência: antes de acrescentar, procure no caderno o título `Aula NN AAAA-MM-DD Pré-aula`; se já existe, não repita. Se o material da mesma aula for atualizado, acrescente uma linha `Atualização AAAA-MM-DD:` no fim da seção dessa aula só se ela ainda estiver sem anotações do Ref; se já tiver anotações, crie a atualização como seção nova no fim.
+   - Material que não é pré-aula (lista, gabarito, slide publicado depois da aula) não abre seção nova: vai só para a pasta (passo 2) e, se for útil, uma linha em `Estudos/<materia>/`.
 6. Pendências: tudo no material que pede ação do Ref (instalar programa, entregar, ler antes, levar algo) vira uma linha em `Sistema/pendencias.md`, com prazo quando houver e chave `<plataforma>-<id>-<assunto>`. Busque a chave antes de criar.
 7. Registre em `Sistema/material-visto.md` (plataforma, curso, id, nome, data, e se foi copiado para o Drive).
 8. Commit e push.

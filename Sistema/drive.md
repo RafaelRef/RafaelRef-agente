@@ -1,6 +1,10 @@
 # Ids do Drive usados pelo agente
 
-Pasta raiz: `Estudos Faculdades` (`18GC57esDihcKo_RWxVdxVWRLRtQEVvFk`). Estrutura: `<faculdade>/<semestre>/<matéria>/`, com os slides originais (`Aula NN AAAA-MM-DD <título>`) e um Google Doc de resumo por aula (`Aula NN AAAA-MM-DD Resumo <título>`).
+Pasta raiz: `Estudos Faculdades` (`18GC57esDihcKo_RWxVdxVWRLRtQEVvFk`). Estrutura: `<faculdade>/<semestre>/<matéria>/`, com os slides originais (`Aula NN AAAA-MM-DD <título>`) e um caderno por matéria (`<matéria> Caderno <semestre>`), Google Doc onde o agente acrescenta a pré-aula de cada aula e o Ref escreve as anotações.
+
+## Cadernos (id do Google Doc)
+
+Nenhum criado ainda.
 
 | Pasta | Id |
 |---|---|
