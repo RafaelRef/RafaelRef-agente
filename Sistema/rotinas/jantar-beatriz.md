@@ -12,7 +12,9 @@ Objetivo (pedido do Ref em 15/12/2026): reativar o hábito de sair pra jantar co
    - Registre em `Encontros/historico.md` (mês, data, status "data marcada").
 3. Confirmação uma semana antes: se o jantar marcado está entre 5 e 9 dias à frente e o status ainda é "data marcada":
    - Escolha o restaurante: o melhor do ranking que caiba nas regras de `Encontros/preferencias.md`, que não tenha sido escolhido nos últimos 3 meses (repetir depois disso pode) e que combine com o dia (ex.: lugar que abre e aceita reserva no dia). Varie o tipo de cozinha mês a mês.
+   - Antes de sugerir, analise o escolhido e os dois do plano B a fundo, mesmo que já estejam no ranking: avaliações recentes (últimos 3 meses, Google e outras), tipo de comida e pratos mais elogiados, preço atual do cardápio, ambiente (bom pra date?) e o que está aparecendo no Instagram e no TikTok. Se algo piorou (nota caindo, reclamações recentes, preço acima do teto), troque.
    - Confira se abre nesse dia e horário e como reserva (site, app, WhatsApp, telefone).
+   - Pegue o link do site oficial e do Instagram de cada um (pedido do Ref: ele usa pra conferir antes de confirmar). Só links verificados, nunca inventados.
    - Atualize a descrição do evento com o restaurante, endereço e como reservar (mantendo `[agente] chave=...`).
    - Status vira "confirmação enviada" no histórico.
 4. Reserva: só quando o Ref responder na conversa da execução algo como "pode reservar". Se o Chrome dele estiver disponível e o restaurante reservar por site ou app, faça a reserva pra 2 pessoas às 20h no nome do Ref. Nunca digite senha, cartão ou pague nada; se pedir login, cartão ou garantia, pare e mande o link. Se só reserva por telefone ou WhatsApp, mande o contato e o texto pronto. Depois registre "reservado" no histórico e na descrição do evento.
@@ -30,9 +32,12 @@ Objetivo (pedido do Ref em 15/12/2026): reativar o hábito de sair pra jantar co
 Só quando algo aconteceu (data marcada, confirmação, triagem refeita). Na confirmação:
 ```
 Jantar com a Beatriz: <dia da semana> <data>, 20h
-Sugestão: <restaurante> (<bairro>, <tipo>), <nota> no Google, ~R$ <preço> pros dois
-Por quê: <uma linha>
-Plano B: <restaurante>, <restaurante>
+Sugestão: <restaurante> (<bairro>, <tipo>), <nota> no Google (<n> avaliações), ~R$ <preço> pros dois
+Por quê: <uma ou duas linhas: o que dizem as avaliações recentes, pratos elogiados, buzz nas redes, clima pra date>
+Site: <link> | Instagram: <link>
+Plano B:
+- <restaurante> (<bairro>, <tipo>, <nota>, ~R$ <preço>): site <link> | Instagram <link>
+- <restaurante> (<bairro>, <tipo>, <nota>, ~R$ <preço>): site <link> | Instagram <link>
 Reserva: <como>. Responde "pode reservar" que eu reservo.
 ```
 Quando só marcou a data: uma linha com a data. Se nada aconteceu: "Nada do jantar essa semana."
