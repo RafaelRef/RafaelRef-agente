@@ -21,7 +21,7 @@ Memória e "código" do agente pessoal do Ref. Cada rotina agendada é uma sess�
 | Todo dia 21h | Resumo do dia seguinte | pausada nas férias, volta 01/02/2027 |
 | Domingo 18h | Revisão semanal (avaliações e pendências; plano de estudos em pausa) | ativa |
 | Todo dia 20h30 | Material de aula (Canvas, e-Disciplinas) + resumo no Drive | pausada nas férias, volta 01/02/2027 |
-| Diária | Triagem de email | a montar |
+| Todo dia ~9h | Triagem de email (só aviso em tópicos, sem rascunho) | ativa |
 | ~~Semanal~~ | ~~Entidades (HJE, InovaBio, IC)~~ | cancelada em 15/12/2026: Ref deixou a diretoria da HJE e da InovaBio e vira conselheiro |
 
 ## Para mudar algo
