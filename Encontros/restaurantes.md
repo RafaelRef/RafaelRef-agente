@@ -27,12 +27,11 @@ Como ler: nota e nº de avaliações do Google vêm do Wanderlog (que reproduz o
 
 | # | Restaurante | Cozinha | Bairro | Preço p/2 (R$) | Google | Redes | Obs |
 |---|---|---|---|---|---|---|---|
-| 1 | Aiô (novo) | taiwanesa contemporânea | Vila Mariana (R. Áurea 307) | 350-400 | 4,8 (298, via Pico) | alta | Michelin Recomendado 2024 e 2025; fila na porta (CNN mai/2026). Mais perto da Aclimação |
+| 1 | Aiô (novo) | taiwanesa contemporânea | Vila Mariana (R. Áurea 307) | 400-500 (pratos R$ 40-75 pra dividir, drinks R$ 50-60) | 4,8 (298, via Pico) | alta | Michelin Recomendado 2024 e 2025; fila na porta (CNN mai/2026). Mais perto da Aclimação |
 | 2 | La Braciera | pizza napolitana | Jardins (Al. Lorena 1040) | 200-350 | 4,8 (9.642) | alta | opção mais leve |
 | 3 | Mapu Baos (na lista como "Manu Baos") | taiwanês (baos) | Vila Mariana (R. Áurea 267) | 120-200 | 4,8 (2.165) | média | casual, mais pra noite leve |
 | 4 | Bráz (Moema ou Quintal) | pizza | Moema (R. Graúna 125); Vila Clementino (R. Gandavo 447) | 250-400 | 4,6 (5.195); Quintal 4,6 (8.195) | alta | Moema fica perto da Bia |
 | 5 | Modern Mamma Osteria | italiano | Itaim (R. Manuel Guedes 160) | 350-550 | 4,7 (6.614) | média/alta | conferir preço com vinho |
-| 6 | Le Bife | bistrô francês de carnes | Itaim (R. Pedroso Alvarenga 1088) | 350-500 | 4,6 (5.407) | alta | Michelin Bib Gourmand |
 | 7 | Le Jazz Brasserie | francês | Pinheiros (R. dos Pinheiros 254); Jardins (Melo Alves 734) | 300-450 | 4,6 (4.102); Jardins 4,6 (2.526) | alta | |
 | 8 | Tanit | espanhol | Jardins (R. Oscar Freire 145) | 450-700 | 4,7 (1.612) | alta | no limite do teto; Michelin |
 | 9 | Nino Cucina e Vino | italiano | Jardim Europa/Itaim (R. Jerônimo da Veiga 30) | 350-550 | 4,5 (7.503) | alta | |
@@ -70,7 +69,7 @@ Novos sem nota ainda (completar na próxima triagem): Cellar Cave (Vila Nova Con
 
 ### Fora do ranking
 
-- Acima do teto de R$ 500: Gero, Ristorantino, Vecchio Torino, Piselli Sud, Parigi (provável, Fasano), Murakami, Huto Kohi, Jun Sakamoto, Aya, Jam (~600; reclamações de preço), Makoto San (~600-800), Kitchin, Kuro, Sushi Vaz (omakase, 1.100-1.500), Ohka (1.200-1.800), Kosushi, Nagayama (provável), Président, Freddy, Rói Méditerranée, D.O.M, Arturito, Banzeiro, Carlota, Varanda, Rodeio, Beefbar, Corrientes 348, Figueira Rubaiyat, Jardineira, Barbacoa, NB Steak, Amadeus, Rufino's, Tasca da Esquina e Adega Santiago (estimativas de 400-600 a 500-800, conferir se um dia faltar opção).
+- Acima do teto de R$ 500: Le Bife (cardápio do site em dez/2026: cortes R$ 140-180, canapés R$ 60-100, sobremesa R$ 39; dá ~R$ 600 pra dois), Gero, Ristorantino, Vecchio Torino, Piselli Sud, Parigi (provável, Fasano), Murakami, Huto Kohi, Jun Sakamoto, Aya, Jam (~600; reclamações de preço), Makoto San (~600-800), Kitchin, Kuro, Sushi Vaz (omakase, 1.100-1.500), Ohka (1.200-1.800), Kosushi, Nagayama (provável), Président, Freddy, Rói Méditerranée, D.O.M, Arturito, Banzeiro, Carlota, Varanda, Rodeio, Beefbar, Corrientes 348, Figueira Rubaiyat, Jardineira, Barbacoa, NB Steak, Amadeus, Rufino's, Tasca da Esquina e Adega Santiago (estimativas de 400-600 a 500-800, conferir se um dia faltar opção).
 - Fora da região: Vicolo Nostro (Brooklin), Fazenda Churrascada (Morumbi), Quintal deBetti (Cidade Jardim), Cór (Alto de Pinheiros, e acima do teto), Pobre Juan (Morumbi), Vila Dali (Tatuapé), Hospedaria (Mooca), Cantón (Pompéia), Nosu (Santana), Su (Higienópolis, acima do teto), Nosh (Santa Cecília, fecha 21h15).
 - Fechados: Magô (definitivo), Mico (definitivo), Kouzina (definitivo), Ciao Pizzeria Napoletana (definitivo), Canto do Picuí (definitivo, segundo o Wanderlog), Ninetto Jardins (unidade fechada; outras no Brooklin), Jamile (temporário desde out/2025, reabertura não confirmada), Bao Bar (possivelmente fechado).
 - Sem jantar: Mila (só até 16h), Capim Santo (horário 10h-18h). Pippo Limone: nota 3,9 e fecha sábado.
