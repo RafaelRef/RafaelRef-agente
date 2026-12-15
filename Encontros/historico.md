@@ -8,3 +8,4 @@
 Notas:
 - 15/12/2026: dezembro sem data. As únicas sextas e sábados com 8+ dias de antecedência eram 25/12 (Natal) e 26/12 (fim de semana do Natal), então passou pra janeiro. 13/01/2027 (aniversário de namoro) cai numa quarta; marcado sáb 16/01 e perguntado ao Ref se prefere o dia 13 mesmo.
 - 15/12/2026 (execução seguinte): triagem completa e ranking gravado em `restaurantes.md`. Evento de 16/01 conferido na agenda, sem mudança. Ainda sem resposta do Ref sobre jantar no dia 13/01 (quarta).
+- 15/12/2026 (nova execução): evento de 16/01 conferido, sem conflito na agenda nem avaliação na semana. Faltam 32 dias, confirmação só entre 7 e 11/01. Sem resposta do Ref sobre o dia 13/01.
