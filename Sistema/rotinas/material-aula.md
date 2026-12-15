@@ -37,18 +37,25 @@ PPTX: não testado. Mesma ideia com JSZip (cdnjs) lendo `ppt/slides/slide*.xml`.
 
 ## Passos
 
-1. Liste material novo nas duas plataformas (máximo 6 por execução, prioridade para aulas dos próximos 2 dias e Einstein).
-2. Leia cada um no visualizador. Não baixe arquivos.
-3. Escreva `Estudos/<materia>/<chave>.md`: conceitos-chave curtos, pré-requisitos e o que revisar, link para o original. Lista de exercício: o que cada questão pede, sem resolver. Prova antiga: atualize `Estudos/<materia>/topicos-mais-cobrados.md`.
-4. Copie para o Drive: crie um Google Doc com o resumo na pasta da matéria do semestre atual dentro de `Estudos Faculdades` (ids em `Sistema/drive.md`), com nome `<AAAA-MM-DD> <título da aula>`. Se a pasta da matéria não existir, crie e registre o id em `Sistema/drive.md`. Antes de criar, confira se o Doc já existe (idempotência).
-5. Pendências: tudo no material que pede ação do Ref (instalar programa, entregar, ler antes, levar algo) vira uma linha em `Sistema/pendencias.md`, com prazo quando houver e chave `<plataforma>-<id>-<assunto>`. Busque a chave antes de criar.
-6. Registre em `Sistema/material-visto.md` (plataforma, curso, id, nome, data).
-7. Commit e push.
+1. Liste material novo nas duas plataformas (prioridade para aulas dos próximos 2 dias e Einstein). Leitura e resumo: máximo 6 por execução. Cópia para o Drive (passo 2): todo material novo, sem limite.
+2. Cópia do arquivo no Drive (pedido do Ref em 15/12/2026): todo slide ou material novo (PDF, PPTX, DOCX, XLSX) de qualquer matéria das duas faculdades vai, no formato original, para a pasta da matéria em `Estudos Faculdades/<faculdade>/<semestre>/<matéria>/` (ids em `Sistema/drive.md`). Exemplo: slide novo de Engenharia Clínica no Canvas vai para `Faculdade Einstein/2027.1 (7º semestre)/EngClin (CEP)`.
+   - Baixe pelo Chrome do Ref (link de download do Canvas ou `pluginfile.php` do e-Disciplinas); o arquivo cai em `Downloads` no computador dele.
+   - Traga o arquivo para a sessão com as ferramentas do computador (`device_stage_files`) e suba para a pasta da matéria com `create_file` do Google Drive, usando referência de arquivo (`sha256:<hash>:<caminho>`), nunca base64 digitado.
+   - Nome no Drive: o nome original do arquivo. Antes de subir, procure na pasta um arquivo com o mesmo nome (idempotência); se existir e o da plataforma for mais novo, suba com ` (atualizado AAAA-MM-DD)` no fim do nome, sem apagar o antigo.
+   - Matéria sem pasta (ex.: matérias da Poli 2027.1): crie a pasta dentro do semestre com a sigla da matéria e registre o id em `Sistema/drive.md`.
+   - Não apague nada no computador do Ref nem no Drive.
+   - Se o download ou o upload falhar, registre em `Sistema/log.md`, siga com o resto e cite em uma linha na notificação.
+3. Leia cada material (até 6) no visualizador ou pelo texto extraído.
+4. Escreva `Estudos/<materia>/<chave>.md`: conceitos-chave curtos, pré-requisitos e o que revisar, link para o original. Lista de exercício: o que cada questão pede, sem resolver. Prova antiga: atualize `Estudos/<materia>/topicos-mais-cobrados.md`.
+5. Resumo no Drive: crie um Google Doc com o resumo na pasta da matéria do semestre atual dentro de `Estudos Faculdades` (ids em `Sistema/drive.md`), com nome `<AAAA-MM-DD> <título da aula>`. Se a pasta da matéria não existir, crie e registre o id em `Sistema/drive.md`. Antes de criar, confira se o Doc já existe (idempotência).
+6. Pendências: tudo no material que pede ação do Ref (instalar programa, entregar, ler antes, levar algo) vira uma linha em `Sistema/pendencias.md`, com prazo quando houver e chave `<plataforma>-<id>-<assunto>`. Busque a chave antes de criar.
+7. Registre em `Sistema/material-visto.md` (plataforma, curso, id, nome, data, e se foi copiado para o Drive).
+8. Commit e push.
 
 ## Notificação
 
 ```
-Material: <n> novos lidos (<matérias>)
+Material: <n> novos lidos (<matérias>), <n> arquivos copiados pro Drive
 Pendências: <n> novas (<a mais urgente>)
 <falhas em uma linha, se houver>
 ```
@@ -56,4 +63,5 @@ Se o Chrome não estiver disponível: uma linha dizendo que pulou o dia.
 
 ## Decisões
 
-- 2026-10-14: Ref liberou download no e-Disciplinas. Mesmo assim, extrair texto na página é o padrão, porque não deixa arquivo no computador dele.
+- 2026-10-14: Ref liberou download no e-Disciplinas.
+- 2026-12-15: Ref pediu que todo slide novo das duas faculdades seja baixado e guardado no Drive, na pasta da matéria. Para ler e resumir, extrair o texto na página continua sendo o método mais rápido.
