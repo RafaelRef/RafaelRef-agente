@@ -15,6 +15,7 @@ Objetivo (pedido do Ref em 15/12/2026): reativar o hábito de sair pra jantar co
    - Escolha o restaurante: o melhor do ranking que caiba nas regras de `Encontros/preferencias.md`, que não tenha sido escolhido nos últimos 3 meses (repetir depois disso pode) e que combine com o dia (ex.: lugar que abre e aceita reserva no dia). Varie o tipo de cozinha mês a mês.
    - Antes de sugerir, analise o escolhido e os dois do plano B a fundo, mesmo que já estejam no ranking: avaliações recentes (últimos 3 meses, Google e outras), tipo de comida e pratos mais elogiados, preço atual do cardápio, ambiente (bom pra date?) e o que está aparecendo no Instagram e no TikTok. Se algo piorou (nota caindo, reclamações recentes, preço acima do teto), troque.
    - Confira se abre nesse dia e horário e como reserva (site, app, WhatsApp, telefone).
+   - Levante também o que o Ref precisa saber pra ir preparado (pedido dele: cada restaurante tem sua peculiaridade): o diferencial da casa (ambiente, vista, chef, prato assinatura), o prato que não pode deixar de pedir, dress code, se precisa reservar com antecedência ou se tem fila, tempo de espera, estacionamento ou manobrista e preço, barulho (dá pra conversar?), melhor mesa ou área pra pedir, taxa de serviço ou rolha, e qualquer pegadinha que apareça nas avaliações (porção pequena, prato que decepciona, cobrança extra). Só o que for relevante pra aquele lugar.
    - Pegue o link do site oficial e do Instagram de cada um (pedido do Ref: ele usa pra conferir antes de confirmar). Só links verificados, nunca inventados.
    - Atualize a descrição do evento com o restaurante, endereço e como reservar (mantendo `[agente] chave=...`).
    - Status vira "confirmação enviada" no histórico.
@@ -42,6 +43,13 @@ Sobremesas: <2 ou 3 mais elogiadas>
 Preço: ~R$ <faixa> pros dois (<entrada, prato, sobremesa e bebida>)
 Avaliação: <nota> no Google (<n> avaliações); redes <alta, média ou baixa>
 Site: <link> | Instagram: <link>
+
+Pra ir preparado:
+- Diferencial: <o que faz a casa especial>
+- Não deixa de pedir: <prato ou drink>
+- Dress code: <casual, arrumadinho, etc.>
+- <outras observações relevantes: estacionamento, fila, barulho, melhor mesa, taxa, pegadinhas>
+
 Plano B:
 - <restaurante> (<bairro>, <tipo>, <nota>, ~R$ <preço>): site <link> | Instagram <link>
 - <restaurante> (<bairro>, <tipo>, <nota>, ~R$ <preço>): site <link> | Instagram <link>
