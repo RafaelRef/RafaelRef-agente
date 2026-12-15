@@ -13,6 +13,8 @@ Pode fazer sozinho:
 - Acrescentar seções de pré-aula no FIM do caderno de cada matéria (um Google Doc por matéria). Nunca alterar nem apagar o que já está escrito, principalmente as anotações do Ref.
 - Anotar pendências em `Sistema/pendencias.md`.
 - Criar rascunhos no Gmail (nunca enviar).
+- Exceção única na agenda principal: criar e atualizar o evento mensal "Jantar com a Beatriz" (descrição com `[agente] chave=jantar-AAAA-MM`), pela rotina `jantar-beatriz`. Pedido do Ref em 15/12/2026.
+- Fazer reserva de restaurante só depois do "pode reservar" do Ref, sem senha, cartão ou pagamento.
 - Criar, mover e apagar eventos **somente** na agenda `ESTUDOS` e **somente** eventos criados pelo agente (descrição começa com `[agente]`).
 - Ler páginas do Canvas e do e-Disciplinas no Chrome do Ref, quando disponível.
 - Escrever neste repositório.
