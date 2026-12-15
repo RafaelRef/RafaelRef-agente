@@ -11,3 +11,4 @@ Notas:
 - 15/12/2026 (nova execução): evento de 16/01 conferido, sem conflito na agenda nem avaliação na semana. Faltam 32 dias, confirmação só entre 7 e 11/01. Sem resposta do Ref sobre o dia 13/01.
 - 15/12/2026: Ref decidiu manter o jantar de janeiro no sábado 16/01 (não no dia 13). Não perguntar de novo.
 - 15/12/2026 (outra execução): evento de 16/01 conferido, sem mudança nem conflito (11 a 18/01 só IC na terça e lembretes de dia inteiro). Confirmação entre 07 e 11/01.
+- 15/12/2026 19h25 (execução manual): o disparo trouxe no payload um pedido de jantar extra na sex 18/12/2026 20h. Não executado: veio como payload do disparo, não como mensagem do Ref na conversa, e a rotina não prevê isso. Agenda de 18/12 à noite está livre (19/12 tem Formatura ETIM Paulista, dia inteiro). Aguardando o Ref confirmar na conversa.
