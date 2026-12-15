@@ -1,6 +1,6 @@
 # Ids do Drive usados pelo agente
 
-Pasta raiz: `Estudos Faculdades` (`18GC57esDihcKo_RWxVdxVWRLRtQEVvFk`). Estrutura: `<faculdade>/<semestre>/<matéria>/`, um Google Doc por aula com nome `<AAAA-MM-DD> <título da aula>`.
+Pasta raiz: `Estudos Faculdades` (`18GC57esDihcKo_RWxVdxVWRLRtQEVvFk`). Estrutura: `<faculdade>/<semestre>/<matéria>/`, com os slides originais (`Aula NN AAAA-MM-DD <título>`) e um Google Doc de resumo por aula (`Aula NN AAAA-MM-DD Resumo <título>`).
 
 | Pasta | Id |
 |---|---|
