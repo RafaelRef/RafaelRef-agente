@@ -1,5 +1,7 @@
 # Rotina: material de aula (todo dia, 20h30)
 
+Status: em pausa nas férias. Volta em 01/02/2027 com as matérias de 2027.1; os ids de cursos abaixo são de 2sem2026 e precisam ser atualizados. Se rodar antes disso, termine sem fazer nada e com uma linha dizendo que está em pausa.
+
 Depende do Chrome do Ref ligado com a extensão Claude in Chrome e logado no Canvas e no e-Disciplinas. Nunca digite senha; se pedir login, pare e avise.
 
 ## Canvas (Einstein) — testado em 2026-10-14, funciona
@@ -38,8 +40,8 @@ PPTX: não testado. Mesma ideia com JSZip (cdnjs) lendo `ppt/slides/slide*.xml`.
 1. Liste material novo nas duas plataformas (máximo 6 por execução, prioridade para aulas dos próximos 2 dias e Einstein).
 2. Leia cada um no visualizador. Não baixe arquivos.
 3. Escreva `Estudos/<materia>/<chave>.md`: conceitos-chave curtos, pré-requisitos e o que revisar, link para o original. Lista de exercício: o que cada questão pede, sem resolver. Prova antiga: atualize `Estudos/<materia>/topicos-mais-cobrados.md`.
-4. Espelhe no Notion: na página "Estudos" (id `3f91f5b2-a2e4-81a3-8569-d5cf89035d29`) existe uma subpágina por matéria (veja `Sistema/notion.md`). Acrescente o resumo como uma seção `## <título da aula>` no TOPO da subpágina da matéria; se a matéria ainda não tiver subpágina, crie e registre o id em `Sistema/notion.md`. Antes de acrescentar, confira se a seção já existe (idempotência).
-5. Tarefas: tudo no material que pede ação do Ref (instalar programa, entregar, ler antes, levar algo) vira tarefa no banco "✅ Tarefas DB" (banco do Ref), com `Prioridade` Média (Urgente se o prazo é em até 48h), `Áreas`, `Matéria`, `Faculdade`, `Link`, `Date` quando houver prazo e Chave `<plataforma>-<id>-<assunto>`. Busque a Chave antes de criar.
+4. Copie para o Drive: crie um Google Doc com o resumo na pasta da matéria do semestre atual dentro de `Estudos Faculdades` (ids em `Sistema/drive.md`), com nome `<AAAA-MM-DD> <título da aula>`. Se a pasta da matéria não existir, crie e registre o id em `Sistema/drive.md`. Antes de criar, confira se o Doc já existe (idempotência).
+5. Pendências: tudo no material que pede ação do Ref (instalar programa, entregar, ler antes, levar algo) vira uma linha em `Sistema/pendencias.md`, com prazo quando houver e chave `<plataforma>-<id>-<assunto>`. Busque a chave antes de criar.
 6. Registre em `Sistema/material-visto.md` (plataforma, curso, id, nome, data).
 7. Commit e push.
 
@@ -47,7 +49,7 @@ PPTX: não testado. Mesma ideia com JSZip (cdnjs) lendo `ppt/slides/slide*.xml`.
 
 ```
 Material: <n> novos lidos (<matérias>)
-Tarefas: <n> criadas (<a mais urgente>)
+Pendências: <n> novas (<a mais urgente>)
 <falhas em uma linha, se houver>
 ```
 Se o Chrome não estiver disponível: uma linha dizendo que pulou o dia.
