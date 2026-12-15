@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jantar com a Beatriz</title>
+<style>
+  :root{
+    --bg:#16110f; --card:#211a17; --line:#3a2f29; --ink:#f4ece4; --mute:#b5a597;
+    --gold:#d9a35b; --wine:#8e2f3c; --ok:#7fb38a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:20px 16px 40px;max-width:560px;margin:0 auto}
+  header{margin-bottom:18px}
+  .kicker{color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:28px;line-height:1.2;margin:4px 0 6px}
+  .when{color:var(--mute)}
+  .badge13{display:inline-block;margin-top:8px;background:var(--wine);color:#fff;border-radius:999px;padding:3px 10px;font-size:12px}
+  .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0 14px}
+  .tab{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 8px;color:var(--ink);text-align:left;cursor:pointer;font:inherit}
+  .tab small{display:block;color:var(--mute);font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+  .tab b{display:block;font-size:14px;line-height:1.25;margin-top:2px}
+  .tab.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .hero{padding:18px 16px 14px;border-bottom:1px solid var(--line)}
+  .hero h2{font-family:Georgia,serif;font-weight:400;font-size:24px}
+  .meta{color:var(--mute);font-size:13px;margin-top:2px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+  .stat{background:#1a1412;border-radius:10px;padding:8px}
+  .stat span{display:block;color:var(--mute);font-size:11px}
+  .stat b{font-size:15px}
+  .pitch{margin-top:12px}
+  details{border-bottom:1px solid var(--line)}
+  details:last-of-type{border-bottom:0}
+  summary{list-style:none;cursor:pointer;padding:13px 16px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--gold);font-weight:400;font-size:20px}
+  details[open] summary::after{content:"–"}
+  .body{padding:0 16px 14px;color:#e6dcd2}
+  .body p+p{margin-top:8px}
+  ul{list-style:none}
+  li{padding:6px 0;border-top:1px dashed var(--line)}
+  li:first-child{border-top:0}
+  li .t{color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:.06em;display:block}
+  .links{display:flex;flex-wrap:wrap;gap:8px;padding:14px 16px 16px;border-top:1px solid var(--line)}
+  .links a{flex:1 1 30%;text-align:center;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 6px;font-size:13px}
+  .links a.main{background:var(--gold);color:#1a120c;border-color:var(--gold);font-weight:600}
+  footer{color:var(--mute);font-size:12px;margin-top:16px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Jantar do mês</div>
+  <h1>Jantar com a Beatriz</h1>
+  <div class="when" id="when"></div>
+  <div id="b13"></div>
+</header>
+
+<nav class="tabs" id="tabs"></nav>
+<main id="view"></main>
+<footer><div style="margin-bottom:6px">Não curtiu nenhuma? Responde <b>D</b> no chat que eu trago outras 3.</div><div id="foot"></div></footer>
+
+<script>
+/* A rotina substitui o objeto abaixo pelos dados reais. Campos vazios somem da tela. */
+const DATA = /*DATA*/{
+ "data": "sexta, 18 de dezembro",
+ "hora": "20h",
+ "mesversario": false,
+ "atualizado": "15/12/2026, 2ª rodada de opções (disponibilidade de mesa não conferida)",
+ "opcoes": [
+  {
+   "nome": "La Braciera",
+   "tipo": "pizza napolitana",
+   "bairro": "Jardins",
+   "endereco": "Al. Lorena, 1040",
+   "nota": "4,8",
+   "avaliacoes": "9.642",
+   "preco": "R$ 200-350",
+   "redes": "alta",
+   "resumo": "19ª melhor pizzaria do mundo no 50 Top Pizza 2025. Noite mais leve e barata, com pizza de nível internacional.",
+   "ambiente": "Acolhedor e movimentado; casa cheia na sexta.",
+   "pratos": [
+    "Margherita (o teste da napolitana)",
+    "Massa de 72h de fermentação com farinha Caputo",
+    "Peça uma clássica e uma da casa pra dividir"
+   ],
+   "sobremesas": [
+    "Não detalhadas nas fontes; pergunte as da casa"
+   ],
+   "preparado": [
+    {
+     "t": "Diferencial",
+     "d": "Ranking mundial de pizza, a mais barata das três."
+    },
+    {
+     "t": "Chegada",
+     "d": "Jantar sex das 18h à meia-noite. Muito procurada: sem reserva, espere fila."
+    },
+    {
+     "t": "Pegadinha",
+     "d": "Pizza napolitana é individual e mais mole no centro, é assim mesmo."
+    },
+    {
+     "t": "Dress code",
+     "d": "Casual."
+    }
+   ],
+   "reserva": "O site convida a reservar mas não diz o canal; conferir no Instagram @labracierapizza ou ligar.",
+   "links": {
+    "site": "https://labraciera.com.br",
+    "instagram": "https://www.instagram.com/labracierapizza/",
+    "cardapio": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=La+Braciera+Alameda+Lorena+1040+São+Paulo",
+    "reserva": ""
+   }
+  },
+  {
+   "nome": "Kotori",
+   "tipo": "japonês autoral (brasa, yoshoku)",
+   "bairro": "Pinheiros",
+   "endereco": "R. Cônego Eugênio Leite, 639",
+   "nota": "4,4",
+   "avaliacoes": "754",
+   "preco": "R$ 350-500",
+   "redes": "alta",
+   "resumo": "Michelin Bib Gourmand e lista 50 Best América Latina. Japonês criativo na brasa com coquetéis e saquê, cara de programa especial.",
+   "ambiente": "Balcão e salão, terraço externo; clima de izakaya moderno.",
+   "pratos": [
+    "Cogumelo eryngui com caldo tostado de frango, tucupi e mostarda",
+    "Peixe maturado (dry aged) na brasa",
+    "Espetos da brasa pra dividir"
+   ],
+   "sobremesas": [
+    "Rabanada de shokupan com sorvete de leite e toffee (a mais citada)"
+   ],
+   "preparado": [
+    {
+     "t": "Não deixa de pedir",
+     "d": "Rabanada de shokupan de sobremesa."
+    },
+    {
+     "t": "Melhor mesa",
+     "d": "Balcão, pra ver a brasa."
+    },
+    {
+     "t": "Chegada",
+     "d": "Tem manobrista. Sex 19h às 23h."
+    },
+    {
+     "t": "Pegadinha",
+     "d": "Pratos pequenos: a conta sobe rápido com drinks, pode encostar no teto."
+    }
+   ],
+   "reserva": "Online pelo Tock (exploretock.com/kotori) ou Gula; telefone (11) 3891-0043.",
+   "links": {
+    "site": "https://tantan.com.br/kotori",
+    "instagram": "https://instagram.com/kotori.sp",
+    "cardapio": "https://linktr.ee/kotori.sp",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Kotori+R.+Cônego+Eugênio+Leite+639+São+Paulo",
+    "reserva": "https://exploretock.com/kotori"
+   }
+  },
+  {
+   "nome": "BASQ",
+   "tipo": "basco na brasa e tapas",
+   "bairro": "Moema/Indianópolis",
+   "endereco": "R. Normândia, 17",
+   "nota": "4,4",
+   "avaliacoes": "177",
+   "preco": "R$ 350-400",
+   "redes": "média",
+   "resumo": "Novidade de 2026 do chef Gustavo Série, cozinha basca na lenha. Pertinho da Bia e de pratos pra dividir.",
+   "ambiente": "Contemporâneo e acolhedor, pensado pra compartilhar.",
+   "pratos": [
+    "Arroz basco de brasa com polvo e sobrasada",
+    "Ojo de bife ancho wagyu",
+    "Eryngui grelhado com homus de couve-flor"
+   ],
+   "sobremesas": [
+    "Tarta de queso (cheesecake basco) com lichia ou jabuticaba"
+   ],
+   "preparado": [
+    {
+     "t": "Diferencial",
+     "d": "O mais perto da casa da Bia; casa nova e menos disputada."
+    },
+    {
+     "t": "Não deixa de pedir",
+     "d": "Arroz basco e a tarta de queso."
+    },
+    {
+     "t": "Chegada",
+     "d": "Manobrista R$ 30. Sex 19h às 23h."
+    },
+    {
+     "t": "Pegadinha",
+     "d": "Poucas avaliações ainda (177), nota menos consolidada."
+    }
+   ],
+   "reserva": "Get In (link na página do BaresSP), sem telefone público.",
+   "links": {
+    "site": "",
+    "instagram": "https://www.instagram.com/basq.sp/",
+    "cardapio": "",
+    "maps": "https://www.google.com/maps/search/?api=1&query=BASQ+R.+Normândia+17+São+Paulo",
+    "reserva": ""
+   }
+  }
+ ]
+};
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const letters = ["A","B","C"];
+
+$("#when").textContent = `${DATA.data}, ${DATA.hora}`;
+if (DATA.mesversario) $("#b13").innerHTML = '<span class="badge13">Dia 13: mesversário</span>';
+if (DATA.atualizado) $("#foot").textContent = `Análise de ${DATA.atualizado}`;
+
+function list(items){ return `<ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`; }
+function sec(title, html, open){ return html ? `<details${open?" open":""}><summary>${title}</summary><div class="body">${html}</div></details>` : ""; }
+
+function render(i){
+  const o = DATA.opcoes[i];
+  document.querySelectorAll(".tab").forEach((t,k)=>t.classList.toggle("on",k===i));
+  const L = o.links || {};
+  const link = (href, label, main) => href ? `<a ${main?'class="main"':''} href="${esc(href)}" target="_blank" rel="noopener">${label}</a>` : "";
+  const cardapio = [
+    o.pratos?.length ? `<span class="t">Pratos</span>${list(o.pratos)}` : "",
+    o.sobremesas?.length ? `<p style="margin-top:10px"><span class="t">Sobremesas</span></p>${list(o.sobremesas)}` : ""
+  ].join("");
+  const prep = o.preparado?.length ? `<ul>${o.preparado.map(p=>`<li><span class="t">${esc(p.t)}</span>${esc(p.d)}</li>`).join("")}</ul>` : "";
+  const onde = [o.endereco ? `<p>${esc(o.endereco)}${o.bairro?`, ${esc(o.bairro)}`:""}</p>` : "", o.reserva ? `<p><b>Reserva:</b> ${esc(o.reserva)}</p>` : ""].join("");
+  $("#view").innerHTML = `
+    <article class="card">
+      <div class="hero">
+        <h2>${esc(o.nome)}</h2>
+        <div class="meta">${esc(o.tipo)}${o.bairro?` · ${esc(o.bairro)}`:""}</div>
+        <div class="stats">
+          <div class="stat"><span>Google</span><b>${esc(o.nota)}</b>${o.avaliacoes?`<span>${esc(o.avaliacoes)} aval.</span>`:""}</div>
+          <div class="stat"><span>Pros dois</span><b>${esc(o.preco)}</b></div>
+          <div class="stat"><span>Redes</span><b>${esc(o.redes)}</b></div>
+        </div>
+        ${o.resumo?`<p class="pitch">${esc(o.resumo)}</p>`:""}
+      </div>
+      ${sec("Ambiente", o.ambiente?`<p>${esc(o.ambiente)}</p>`:"", false)}
+      ${sec("Cardápio", cardapio, false)}
+      ${sec("Pra ir preparado", prep, true)}
+      ${sec("Onde e como reservar", onde, false)}
+      ${(()=>{const h=link(L.reserva,"Reservar",true)+link(L.cardapio,"Cardápio")+link(L.instagram,"Instagram")+link(L.site,"Site")+link(L.maps,"Mapa");return h?`<div class="links">${h}</div>`:"";})()}
+    </article>`;
+}
+
+$("#tabs").innerHTML = DATA.opcoes.map((o,i)=>`<button class="tab" onclick="render(${i})"><small>Opção ${letters[i]}</small><b>${esc(o.nome)}</b></button>`).join("");
+render(0);
+</script>
+</body>
+</html>
