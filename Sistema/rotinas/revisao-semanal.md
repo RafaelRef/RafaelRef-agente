@@ -2,7 +2,7 @@
 
 Objetivo: o Ref começa a semana sabendo quais avaliações e pendências vêm aí.
 
-Mudança de 15/12/2026: o Notion foi abandonado e o plano de estudos (sessões de manutenção e pré-prova) está em pausa enquanto o Ref redefine os blocos de estudo, que estavam confusos e pesados demais por dia. Até ele definir o novo formato:
+Mudança de 15/12/2026: o Notion foi abandonado e o plano de estudos (sessões de manutenção e pré-prova) foi suspenso. Os blocos de estudo não funcionaram: o Ref estuda conforme a demanda e muito com os amigos, então não quer horário cravado. A rotina de estudo do semestre que vem será alinhada depois. Até lá:
 - Não crie, mova nem apague sessões de estudo em lugar nenhum. Os scripts em `Sistema/scripts/` ficam parados.
 - Não mexa na agenda `ESTUDOS` (as aulas de 2027.1 estão lá e são do Ref).
 - Nas férias (até 31/01/2027) a revisão é curta: sem aula, normalmente não há nada além de pendências.

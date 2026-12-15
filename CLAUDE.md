@@ -55,7 +55,7 @@ A notificação é a mensagem final da sessão: o Ref recebe o aviso no celular 
 Só existe uma notificação por execução, curta e direta, em português informal, sem emojis e sem travessão. Urgente (merece ser destacado no topo) é apenas:
 1. Prova, TBL, quiz ou prazo em até 48h.
 2. Aula cancelada, remarcada, online ou com mudança de sala.
-3. Algo de HJE, InovaBio, Código Social ou IC pedindo resposta do Ref.
+3. Algo da IC ou alguém pedindo resposta direta do Ref. HJE e InovaBio só se for pedido direto a ele (desde 2027 ele é conselheiro, não diretor).
 
 Se não houver nada útil, a mensagem diz isso em uma linha.
 
