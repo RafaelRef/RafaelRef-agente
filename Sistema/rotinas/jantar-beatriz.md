@@ -31,28 +31,28 @@ Objetivo (pedido do Ref em 15/12/2026): reativar o hábito de sair pra jantar co
 
 ## Notificação
 
-Só quando algo aconteceu (data marcada, confirmação, triagem refeita). Na confirmação:
+Pedido do Ref em 15/12/2026: no celular, texto longo cansa. A análise continua profunda, mas a confirmação vai em duas partes: uma página e uma mensagem curta.
+
+### 1. Página (só na confirmação de uma semana antes)
+
+- Copie `Encontros/template.html` e troque o objeto depois de `/*DATA*/` pelos dados reais: `data` (ex.: "sábado, 16 de janeiro"), `hora`, `mesversario` (true se for dia 13), `atualizado` (data da análise) e `opcoes` com exatamente 3 restaurantes (o escolhido primeiro, depois os dois do plano B).
+- Para cada opção: `nome`, `tipo`, `bairro`, `endereco`, `nota`, `avaliacoes`, `preco` (faixa pros dois), `redes` (alta, média, baixa), `resumo` (2 frases: proposta e por que é bom pra date), `ambiente` (1 ou 2 frases), `pratos` (3 a 4 mais elogiados), `sobremesas` (2 a 3), `preparado` (lista de {t, d}: diferencial, não deixa de pedir, dress code, chegada e estacionamento, barulho, melhor mesa, taxas, pegadinhas; só o que valer pro lugar), `reserva` (como reserva) e `links` (site, instagram, cardapio, maps, reserva; só links verificados, vazio se não achar).
+- Textos curtos e objetivos. Nada de parágrafo longo.
+- Salve como `Jantar <AAAA-MM-DD>.html` e mostre ao Ref na conversa com a ferramenta de enviar arquivo, exibindo a página (display render). Se essa ferramenta não existir na sessão, publique como artefato privado. Se nenhuma das duas existir, mande o arquivo anexado.
+
+### 2. Mensagem curta no chat (depois da página)
+
 ```
-Jantar com a Beatriz: <dia da semana>, <data>, 20h <(mesversário!) se for dia 13>
+Jantar com a Beatriz: <dia da semana>, <data>, 20h <(dia 13, mesversário!) se for o caso>
+Minha sugestão: <restaurante> (<bairro>). As 3 opções estão na página acima.
 
-<Restaurante> (<tipo de cozinha>)
-Resumo: <2 ou 3 frases: proposta da casa, ambiente, por que é bom pra date, o que dizem as avaliações recentes e as redes>
-Onde: <endereço>, <bairro> (<link do Google Maps>)
-Pratos principais: <3 ou 4 mais elogiados>
-Sobremesas: <2 ou 3 mais elogiadas>
-Preço: ~R$ <faixa> pros dois (<entrada, prato, sobremesa e bebida>)
-Avaliação: <nota> no Google (<n> avaliações); redes <alta, média ou baixa>
-Site: <link> | Instagram: <link>
-
-Pra ir preparado:
-- Diferencial: <o que faz a casa especial>
-- Não deixa de pedir: <prato ou drink>
-- Dress code: <casual, arrumadinho, etc.>
-- <outras observações relevantes: estacionamento, fila, barulho, melhor mesa, taxa, pegadinhas>
-
-Plano B:
-- <restaurante> (<bairro>, <tipo>, <nota>, ~R$ <preço>): site <link> | Instagram <link>
-- <restaurante> (<bairro>, <tipo>, <nota>, ~R$ <preço>): site <link> | Instagram <link>
-Reserva: <como reserva>, pra <dia da semana> <data> às 20h. Responde "pode reservar" que eu reservo.
+1. Qual restaurante? A, B ou C
+2. A data <data> às 20h continua boa?
+3. Quer que eu reserve?
 ```
-Quando só marcou a data: uma linha com a data. Se nada aconteceu: "Nada do jantar essa semana."
+Se a ferramenta de perguntas de múltipla escolha estiver disponível, faça essas 3 perguntas por ela; senão, em texto como acima. Se o Ref responder, siga: reserve o escolhido (passo 4), ou mude a data e o evento se ele pedir.
+
+### Outras execuções
+
+- Só marcou a data: uma linha com a data.
+- Nada aconteceu: "Nada do jantar essa semana."
