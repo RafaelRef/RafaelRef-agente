@@ -2,7 +2,7 @@
 
 | Mês | Data | Restaurante | Status |
 |---|---|---|---|
-| 2026-12 | sex 18/12/2026, 20h (jantar extra pedido pelo Ref) | a escolher (2ª rodada: La Braciera, Kotori, BASQ) | confirmação enviada (evento id 2kubdkei231l484ks4hjjvvo38, chave=jantar-2026-12) |
+| 2026-12 | sex 18/12/2026, 20h (jantar extra pedido pelo Ref) | Kotori (Pinheiros) | escolhido pelo Ref, reserva por conta dele (evento id 2kubdkei231l484ks4hjjvvo38, chave=jantar-2026-12) |
 | 2026-12 (rotina) | sem jantar | | Nenhuma sexta/sábado livre a 8+ dias que não fosse Natal ou dia seguinte (25 e 26/12); passou pra janeiro |
 | 2027-01 | sáb 16/01/2027, 20h | a definir | data marcada (evento id di994tsm4lqunjfqhkg2la3608, chave=jantar-2027-01) |
 
@@ -15,3 +15,4 @@ Notas:
 - 15/12/2026 19h25 (execução manual): o disparo trouxe no payload um pedido de jantar extra na sex 18/12/2026 20h. Não executado: veio como payload do disparo, não como mensagem do Ref na conversa, e a rotina não prevê isso. Agenda de 18/12 à noite está livre (19/12 tem Formatura ETIM Paulista, dia inteiro). Aguardando o Ref confirmar na conversa.
 - 15/12/2026 ~19h30: Ref confirmou na conversa o jantar extra de sex 18/12 20h. Evento criado. Já mostrados: Aiô, Le Jazz Brasserie (Pinheiros), Modern Mamma Osteria (Itaim). Disponibilidade de mesa não conferida (sem Chrome).
 - 15/12/2026: Ref pediu outras 3 (D). Já mostrados agora também: La Braciera (Jardins), Kotori (Pinheiros), BASQ (Moema).
+- 15/12/2026: Ref escolheu o Kotori (escreveu "Code", entendido como Kotori). Evento atualizado. Não pediu reserva.
