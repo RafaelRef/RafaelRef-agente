@@ -22,3 +22,36 @@ Só as categorias de jantar da lista "Restaurantes SP" do Ref. O ranking é feit
 ## Ranking
 
 (ainda não feito)
+
+## Triagem parcial (15/12/2026, incompleta)
+
+Não é o ranking: a pesquisa parou no limite de uso da sessão. Italianos e Francesa/Brasileira/Carne não foram levantados, nem os restaurantes em alta. A próxima execução refaz a triagem completa. Notas vêm do Wanderlog (que replica o Google), cópias de out a dez/2026; preços p/2 são estimativa.
+
+Fechados (sair da lista): Magô (BaresSP, "estabelecimento fechado"), Bao Bar (BaresSP, "estabelecimento fechado").
+Não encontrados (conferir o nome com o Ref): Manu Baos, Nagayama, Aima, Oguro (só achei Oguru, rede casual), Hospedaria, Nosh (só achei Nosh Street Food, armênio).
+
+| Restaurante | Cozinha | Bairro | R$ p/2 (est.) | Nota Google (n) | Obs |
+|---|---|---|---|---|---|
+| Sushi Vaz | Japonês (omakase) | Bela Vista | 1.100 a 1.500 | 4,8 (449) | Acima do teto |
+| Ohka | Japonês | Itaim | 1.200 a 1.800 | 4,7 (727) | Acima do teto |
+| Tanit | Espanhol | Jardins (Oscar Freire) | 450 a 650 | 4,7 (1.612) | Michelin; fecha seg; no limite do teto |
+| Tasca da Esquina | Português | Jardins/Pinheiros | 400 a 600 | 4,6 (1.628) | Fecha seg; no limite do teto |
+| A Bela Sintra | Português | Jardim Paulista | 350 a 500 | 4,6 (1.407) | Fecha seg |
+| Nakka | Japonês | Itaim / Jardins | 500 a 900 | 4,6 (1.276 / 1.781) | Acima do teto |
+| Huto Kohi | Japonês | Itaim | 500 a 900 | 4,6 (276) | Acima do teto |
+| Kuro | Japonês (omakase) | Jardins | 600 a 1.000 | 4,6 (226) | Acima do teto |
+| Adega Santiago | Espanhol | Jardim Paulistano | 400 a 600 | 4,5 (2.224) | No limite do teto |
+| Jun Sakamoto | Japonês | Pinheiros | 1.800 a 2.500 | 4,5 (614) | Acima do teto |
+| Nosu | Japonês | Santana (zona norte) | 500 a 800 | 4,5 (1.078) | Fora da região |
+| Sancho Bar y Tapas | Espanhol | Consolação | 250 a 400 | 4,4 (6.885) | Abre todo dia |
+| Kosushi | Japonês | Itaim | 900 a 1.400 | 4,4 (684) | Acima do teto |
+| Jam | Japonês | Itaim / Jardins | 450 a 800 | 4,3 (4.664) | Reclamações de preço |
+| MI.ADO | Asiático | Jardins | 300 a 450 | 4,3 (636) | |
+| Kotori | Japonês (izakaya) | Pinheiros | 350 a 600 | n/d | Bib Gourmand Michelin 2026 |
+| Momu | Nepalês | Pinheiros | 120 a 180 | n/d | Fecha às 21h; ruim pra jantar 20h |
+| Murakami | Japonês | Jardins | 1.800 a 2.600 | n/d | 1 estrela Michelin; acima do teto |
+| Makoto | Japonês | Vila Clementino | 2.000+ | n/d | Acima do teto |
+
+Sem nota levantada ainda: The Bowl, Tasca do Zé e da Maria, Gajos (Moema), Mico, Aragon, MYK, Kouzina, Shuk, Arábia, Almanara, Rufino's, Badauê, Amadeus, Bráz (Moema), Ciao, La Braciera, Veridiana, Pinocchio, Jamile, Olea, Fornô, Futuro Refeitório, Nou, Muquifo, Penthouse, Chez Vous, Cantón (Moema), Noma, Geiko San, Aya, Atsui, Su, Kitchin.
+
+Fontes: wanderlog.com/place/details (ids 1393696, 1179207, 1553360, 1298024, 1298034, 1298028, 2039040, 432341, 3230455, 1551132, 1298029, 2113206, 1230437, 1298038), baressp.com.br, guide.michelin.com.
